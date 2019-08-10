@@ -9,7 +9,7 @@ For the Place attribute I looked at Burger King location:
 * What are the decision criteria for Burger King to decide in a specific location?
 
 # Way of working
-
+![](https://github.com/leonsmiers/burgerking-Google-datascience/blob/master/wow-bk-research.jpg)
 For every Burger King location in The Netherlands the following 12 features are investigated:
 * Shopping nearby:  Department stores / Shops
 * Travel proximity: Subway station / Train station / Metro / Airport / Gas station 
