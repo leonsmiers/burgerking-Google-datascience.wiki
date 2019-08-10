@@ -4,7 +4,7 @@
 For my MBA at the [OneMBA at the RSM](https://www.rsm.nl/mba/global-executive-onemba) I investigated Burger King as part of the Marketing curriculum. 
 
 The 4Ps (Product, Place, Price, Promotion) make up a typical marketing mix. 
-For the Place attribute I looked at Burger King location:
+For the Place attribute I looked at Burger King location in The Netherlands:
 * What is the point of sale for Burger King? 
 * What are the decision criteria for Burger King to decide in a specific location?
 
